@@ -1,0 +1,650 @@
+
+09182025 10:35:19 PM: INFO: ************* TEST_001_Login *****************
+09182025 10:35:19 PM: INFO: ************* Verifying Home Page Title *****************
+09182025 10:35:22 PM: INFO: ************* Home Page Title test is passed *****************
+09182025 10:35:23 PM: INFO: ************* Verifying Login test *****************
+09182025 10:36:11 PM: INFO: ************* Login test is passed *****************
+09222025 04:12:31 PM: INFO: ************* Verifying Login test *****************
+09222025 04:12:31 PM: INFO: ************* TEST_001_Login *****************
+09222025 04:12:31 PM: INFO: ************* Verifying Home Page Title *****************
+09222025 04:12:35 PM: INFO: ************* Home Page Title test is passed *****************
+09222025 04:12:55 PM: INFO: ************* Login test is passed *****************
+09232025 04:09:08 PM: INFO: ************* TEST_001_Login *****************
+09232025 04:09:08 PM: INFO: ************* Verifying Home Page Title *****************
+09232025 04:09:21 PM: INFO: ************* Home Page Title test is passed *****************
+09232025 04:09:23 PM: INFO: ************* Verifying Login test *****************
+09232025 04:09:27 PM: INFO: ************* Login test is passed *****************
+09232025 04:30:24 PM: INFO: ************* TEST_001_Login *****************
+09232025 04:30:24 PM: INFO: ************* Verifying Home Page Title *****************
+09232025 04:30:26 PM: INFO: ************* Home Page Title test is passed *****************
+09232025 04:30:27 PM: INFO: ************* Verifying Login test *****************
+09232025 04:30:34 PM: INFO: ************* Login test is passed *****************
+09252025 02:03:23 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:05:25 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:18:19 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:20:18 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:24:41 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:29:07 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:32:48 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:35:27 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:41:21 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 02:44:29 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 03:45:11 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 03:47:40 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 03:49:42 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 03:51:18 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 03:53:28 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 03:58:58 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 04:00:32 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 04:50:17 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 04:58:14 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 05:04:55 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09252025 05:12:20 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 12:20:21 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 12:25:51 PM: INFO: ************* TEST_001_Login *****************
+09262025 12:25:51 PM: INFO: ************* Verifying Home Page Title *****************
+09262025 12:25:52 PM: INFO: ************* Home Page Title test is passed *****************
+09262025 12:25:54 PM: INFO: ************* Verifying Login test *****************
+09262025 12:25:59 PM: INFO: ************* Login test is passed *****************
+09262025 12:30:03 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 12:38:10 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 12:38:43 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 12:46:26 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 12:58:12 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 01:01:53 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 01:08:42 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 01:25:16 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 01:28:29 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 01:46:04 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 01:58:23 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:04:36 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:10:13 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:10:42 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:10:42 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:10:42 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:18:06 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:18:35 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:18:35 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:18:35 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:21:58 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:22:26 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:22:26 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:22:26 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:31:29 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:31:57 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:31:57 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:31:57 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:35:09 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:35:38 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:35:38 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:35:38 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:35:52 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:36:25 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:36:25 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:36:25 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:40:20 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:48:24 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:51:44 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:52:13 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:52:14 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:52:14 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:54:27 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:54:34 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 02:54:42 PM: INFO: Test data is Passed
+09262025 02:54:49 PM: INFO: Test data is Passed
+09262025 02:54:49 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:54:49 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:54:49 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 02:56:39 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 02:56:47 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 02:56:55 PM: INFO: Test data is Passed
+09262025 02:57:01 PM: INFO: Test data is Passed
+09262025 02:57:01 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 02:57:01 PM: INFO: ********** End of Login DDT Testing **********
+09262025 02:57:01 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 03:10:27 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 03:10:38 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 03:10:46 PM: INFO: Test data is Passed
+09262025 03:10:53 PM: INFO: Test data is Passed
+09262025 03:10:53 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 03:10:54 PM: INFO: ********** End of Login DDT Testing **********
+09262025 03:10:54 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 03:19:41 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 03:19:49 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 03:19:58 PM: INFO: Test data is Passed
+09262025 03:20:06 PM: INFO: Test data is Passed
+09262025 03:20:06 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 03:20:06 PM: INFO: ********** End of Login DDT Testing **********
+09262025 03:20:06 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 03:21:17 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 03:21:25 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 03:21:33 PM: INFO: Test data is Passed
+09262025 03:21:41 PM: INFO: Test data is Passed
+09262025 03:21:41 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 03:21:42 PM: INFO: ********** End of Login DDT Testing **********
+09262025 03:21:42 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 03:22:05 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 03:22:13 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 03:22:21 PM: INFO: Test data is Passed
+09262025 03:22:29 PM: INFO: Test data is Passed
+09262025 03:22:30 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 03:22:30 PM: INFO: ********** End of Login DDT Testing **********
+09262025 03:22:30 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 04:22:11 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 04:22:19 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 04:22:27 PM: INFO: Test data is Passed
+09262025 04:22:35 PM: INFO: Test data is Passed
+09262025 04:22:35 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 04:22:35 PM: INFO: ********** End of Login DDT Testing **********
+09262025 04:22:35 PM: INFO: ********** Completed Test_002_Login_DDT **********
+09262025 04:22:45 PM: INFO: ************* Verifying Test_002_Login_DDT *****************
+09262025 04:22:53 PM: INFO: Test Data Set 2: Login passed. Proceeding to Logout.
+09262025 04:23:01 PM: INFO: Test data is Passed
+09262025 04:23:09 PM: INFO: Test data is Passed
+09262025 04:23:09 PM: INFO: Test Valid Login DDT Testing is Passed
+09262025 04:23:10 PM: INFO: ********** End of Login DDT Testing **********
+09262025 04:23:10 PM: INFO: ********** Completed Test_002_Login_DDT **********
+10232025 02:16:31 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 02:16:31 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 02:16:35 PM: INFO: ************* Login is completed *****************
+10232025 02:16:35 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 02:16:36 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 02:18:58 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 02:18:58 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 02:19:01 PM: INFO: ************* Login is completed *****************
+10232025 02:19:01 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 02:19:02 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 02:22:06 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 02:22:06 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 02:22:09 PM: INFO: ************* Login is completed *****************
+10232025 02:22:09 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 02:22:10 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 02:23:42 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 02:23:42 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 02:23:45 PM: INFO: ************* Login is completed *****************
+10232025 02:23:45 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 02:23:47 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 03:27:37 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 03:27:37 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 03:27:41 PM: INFO: ************* Login is completed *****************
+10232025 03:27:41 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 03:27:42 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 03:30:35 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 03:30:35 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 03:30:38 PM: INFO: ************* Login is completed *****************
+10232025 03:30:38 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 03:30:39 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 03:35:02 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 03:35:02 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 03:35:05 PM: INFO: ************* Login is completed *****************
+10232025 03:35:05 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 03:35:07 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 03:39:39 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 03:39:39 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 03:39:42 PM: INFO: ************* Login is completed *****************
+10232025 03:39:42 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 03:39:44 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 03:46:41 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 03:46:41 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 03:46:44 PM: INFO: ************* Login is completed *****************
+10232025 03:46:44 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 03:46:46 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 03:46:49 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 03:48:11 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 03:48:11 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 03:48:15 PM: INFO: ************* Login is completed *****************
+10232025 03:48:15 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 03:48:18 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 03:48:21 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 04:39:20 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 04:39:20 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 04:39:22 PM: INFO: ************* Login is completed *****************
+10232025 04:39:22 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 04:39:24 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 04:39:26 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 04:51:11 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 04:51:11 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 04:51:14 PM: INFO: ************* Login is completed *****************
+10232025 04:51:14 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 04:51:17 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 04:51:19 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 04:51:27 PM: INFO: ************* Test_003_Add_New_Customer testcase is Failed *****************
+10232025 05:06:35 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:06:35 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:06:37 PM: INFO: ************* Login is completed *****************
+10232025 05:06:37 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:06:39 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:06:42 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:07:43 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:07:43 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:07:44 PM: INFO: ************* Login is completed *****************
+10232025 05:07:44 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:07:46 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:07:49 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:08:38 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:08:38 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:08:40 PM: INFO: ************* Login is completed *****************
+10232025 05:08:40 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:08:41 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:08:44 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:15:13 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:15:13 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:15:15 PM: INFO: ************* Login is completed *****************
+10232025 05:15:15 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:15:17 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:15:20 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:32:02 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:32:02 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:32:05 PM: INFO: ************* Login is completed *****************
+10232025 05:32:05 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:32:08 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:32:11 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:36:28 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:36:28 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:36:30 PM: INFO: ************* Login is completed *****************
+10232025 05:36:30 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:36:32 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:36:35 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:38:31 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:38:31 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:38:33 PM: INFO: ************* Login is completed *****************
+10232025 05:38:33 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:38:35 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:38:38 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:43:59 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:43:59 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:44:02 PM: INFO: ************* Login is completed *****************
+10232025 05:44:02 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:44:04 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:44:07 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 05:45:48 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 05:45:48 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 05:45:51 PM: INFO: ************* Login is completed *****************
+10232025 05:45:51 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 05:45:53 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 05:45:56 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 06:28:44 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 06:28:44 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 06:28:48 PM: INFO: ************* Login is completed *****************
+10232025 06:28:48 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 06:28:50 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 06:28:53 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 06:29:18 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 06:29:18 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 06:29:21 PM: INFO: ************* Login is completed *****************
+10232025 06:29:21 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 06:29:23 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 06:29:26 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 06:51:34 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 06:51:34 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 06:51:37 PM: INFO: ************* Login is completed *****************
+10232025 06:51:37 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 06:51:40 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 06:51:44 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 06:53:35 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 06:53:35 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 06:53:38 PM: INFO: ************* Login is completed *****************
+10232025 06:53:38 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 06:53:41 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 06:53:44 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 06:55:10 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 06:55:10 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 06:55:13 PM: INFO: ************* Login is completed *****************
+10232025 06:55:13 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 06:55:15 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 06:55:17 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 06:55:45 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 06:55:45 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 06:55:48 PM: INFO: ************* Login is completed *****************
+10232025 06:55:48 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 06:55:50 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 06:55:51 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 06:59:35 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 06:59:35 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 06:59:39 PM: INFO: ************* Login is completed *****************
+10232025 06:59:39 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 06:59:41 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 06:59:42 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 07:01:47 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 07:01:47 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 07:01:50 PM: INFO: ************* Login is completed *****************
+10232025 07:01:50 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 07:01:52 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 07:01:54 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 07:04:05 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 07:04:05 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 07:04:08 PM: INFO: ************* Login is completed *****************
+10232025 07:04:08 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 07:04:11 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 07:04:12 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 07:10:29 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 07:10:29 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 07:10:32 PM: INFO: ************* Login is completed *****************
+10232025 07:10:32 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 07:10:34 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 07:10:36 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 07:19:19 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 07:19:19 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 07:19:22 PM: INFO: ************* Login is completed *****************
+10232025 07:19:22 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 07:19:24 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 07:19:25 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10232025 07:22:20 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10232025 07:22:20 PM: INFO: ************* Verifying Add New Customer Page *****************
+10232025 07:22:23 PM: INFO: ************* Login is completed *****************
+10232025 07:22:23 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10232025 07:22:26 PM: INFO: ************* Providing 'New Customer' info started *****************
+10232025 07:22:27 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 12:36:40 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 12:36:40 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 12:36:43 PM: INFO: ************* Login is completed *****************
+10242025 12:36:43 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 12:36:45 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 12:36:46 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 12:51:05 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 12:51:05 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 12:51:07 PM: INFO: ************* Login is completed *****************
+10242025 12:51:07 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 12:51:09 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 12:51:10 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 12:54:50 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 12:54:50 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 12:54:52 PM: INFO: ************* Login is completed *****************
+10242025 12:54:52 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 12:54:54 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 12:54:55 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 12:55:31 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 12:55:31 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 12:55:33 PM: INFO: ************* Login is completed *****************
+10242025 12:55:33 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 12:55:34 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 12:55:36 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 12:59:36 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 12:59:36 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 12:59:38 PM: INFO: ************* Login is completed *****************
+10242025 12:59:38 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 12:59:40 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 12:59:41 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 01:04:48 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 01:04:48 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 01:04:50 PM: INFO: ************* Login is completed *****************
+10242025 01:04:50 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 01:04:52 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 01:18:08 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 01:18:08 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 01:18:10 PM: INFO: ************* Login is completed *****************
+10242025 01:18:10 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 01:18:12 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 01:18:14 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 01:22:10 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 01:22:10 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 01:22:12 PM: INFO: ************* Login is completed *****************
+10242025 01:22:12 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 01:22:14 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 01:22:19 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 01:24:38 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 01:24:38 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 01:24:41 PM: INFO: ************* Login is completed *****************
+10242025 01:24:41 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 01:24:42 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 01:24:47 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 01:25:02 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 01:25:02 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 01:25:05 PM: INFO: ************* Login is completed *****************
+10242025 01:25:05 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 01:25:08 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 01:25:14 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 01:36:42 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 01:36:42 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 01:36:45 PM: INFO: ************* Login is completed *****************
+10242025 01:36:45 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 01:36:48 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 01:36:53 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 01:57:05 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 01:57:05 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 01:57:07 PM: INFO: ************* Login is completed *****************
+10242025 01:57:07 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 01:57:09 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 01:57:14 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:02:52 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:02:52 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:02:56 PM: INFO: ************* Login is completed *****************
+10242025 02:02:56 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:02:58 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:03:03 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:07:25 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:07:25 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:07:27 PM: INFO: ************* Login is completed *****************
+10242025 02:07:27 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:07:29 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:07:34 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:09:22 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:09:22 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:09:24 PM: INFO: ************* Login is completed *****************
+10242025 02:09:24 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:09:26 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:09:31 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:20:07 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:20:07 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:20:09 PM: INFO: ************* Login is completed *****************
+10242025 02:20:09 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:20:11 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:20:17 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:20:50 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:20:50 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:20:52 PM: INFO: ************* Login is completed *****************
+10242025 02:20:52 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:20:54 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:21:00 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:21:52 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:21:52 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:21:54 PM: INFO: ************* Login is completed *****************
+10242025 02:21:54 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:21:56 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:22:01 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:33:00 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:33:00 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:33:03 PM: INFO: ************* Login is completed *****************
+10242025 02:33:03 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:33:05 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:33:10 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:41:41 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:41:41 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:41:44 PM: INFO: ************* Login is completed *****************
+10242025 02:41:44 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:41:46 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:41:51 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 02:46:07 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 02:46:07 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 02:46:10 PM: INFO: ************* Login is completed *****************
+10242025 02:46:10 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 02:46:12 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 02:46:17 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:00:30 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:00:30 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:00:33 PM: INFO: ************* Login is completed *****************
+10242025 03:00:33 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:00:35 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:00:40 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:11:13 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:11:13 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:11:15 PM: INFO: ************* Login is completed *****************
+10242025 03:11:15 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:11:18 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:11:23 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:13:59 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:13:59 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:14:02 PM: INFO: ************* Login is completed *****************
+10242025 03:14:02 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:14:04 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:14:10 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:14:49 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:14:49 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:14:52 PM: INFO: ************* Login is completed *****************
+10242025 03:14:52 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:14:54 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:14:59 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:15:39 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:15:39 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:15:42 PM: INFO: ************* Login is completed *****************
+10242025 03:15:42 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:15:44 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:15:49 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:18:12 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:18:12 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:18:14 PM: INFO: ************* Login is completed *****************
+10242025 03:18:14 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:18:16 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:18:22 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:21:14 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:21:14 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:21:17 PM: INFO: ************* Login is completed *****************
+10242025 03:21:17 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:21:19 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:21:36 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:21:43 PM: INFO: Actual success message: ×
+The new customer has been added successfully.
+10242025 03:21:43 PM: INFO: ************* Test_003_Add_New_Customer testcase is Passed *****************
+10242025 03:25:59 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:25:59 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:26:02 PM: INFO: ************* Login is completed *****************
+10242025 03:26:02 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:26:05 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:26:21 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:26:29 PM: INFO: Actual success message: ×
+The new customer has been added successfully.
+10242025 03:26:29 PM: INFO: ************* Test_003_Add_New_Customer testcase is Passed *****************
+10242025 03:29:57 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:29:57 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:30:00 PM: INFO: ************* Login is completed *****************
+10242025 03:30:00 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:30:02 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:30:18 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:30:23 PM: INFO: Actual success message: ×
+The new customer has been added successfully.
+10242025 03:30:23 PM: INFO: ************* Test_003_Add_New_Customer testcase is Passed *****************
+10242025 03:34:09 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10242025 03:34:09 PM: INFO: ************* Verifying Add New Customer Page *****************
+10242025 03:34:12 PM: INFO: ************* Login is completed *****************
+10242025 03:34:12 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10242025 03:34:14 PM: INFO: ************* Providing 'New Customer' info started *****************
+10242025 03:34:30 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10242025 03:34:35 PM: INFO: Actual success message: ×
+The new customer has been added successfully.
+10242025 03:34:35 PM: INFO: ************* Test_003_Add_New_Customer testcase is Passed *****************
+10272025 01:09:04 PM: INFO: ************* Test_004_Search_Customer *****************
+10272025 01:09:04 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:09:18 PM: INFO: ************* Login is Successful *****************
+10272025 01:09:18 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:09:19 PM: INFO: ************* Searching 'Customer' by Email ID *****************
+10272025 01:09:24 PM: INFO: ************* Test_004_Search_Customer by Email ID is Passed *****************
+10272025 01:21:21 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:21:21 PM: INFO: ************* Test_004_Search_Customer by Email ID *****************
+10272025 01:21:26 PM: INFO: ************* Login is Successful *****************
+10272025 01:21:26 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:21:27 PM: INFO: ************* Searching 'Customer' by Email ID *****************
+10272025 01:21:31 PM: INFO: ************* Test_004_Search_Customer by Email ID is Passed *****************
+10272025 01:21:33 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:21:33 PM: INFO: ************* Test_005_Search_Customer by Name *****************
+10272025 01:21:37 PM: INFO: ************* Login is Successful *****************
+10272025 01:21:37 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:21:38 PM: INFO: ************* Searching 'Customer' by Name *****************
+10272025 01:21:42 PM: INFO: ************* Test_005_Search_Customer by Name is Passed *****************
+10272025 01:30:48 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:30:48 PM: INFO: ************* Test_004_Search_Customer by Email ID *****************
+10272025 01:30:52 PM: INFO: ************* Login is Successful *****************
+10272025 01:30:52 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:30:54 PM: INFO: ************* Searching 'Customer' by Email ID *****************
+10272025 01:30:57 PM: INFO: ************* Test_004_Search_Customer by Email ID is Passed *****************
+10272025 01:30:59 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:30:59 PM: INFO: ************* Test_005_Search_Customer by Name *****************
+10272025 01:31:03 PM: INFO: ************* Login is Successful *****************
+10272025 01:31:03 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:31:04 PM: INFO: ************* Searching 'Customer' by Name *****************
+10272025 01:31:07 PM: INFO: ************* Test_005_Search_Customer by Name is Passed *****************
+10272025 01:31:11 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:31:11 PM: INFO: ************* Test_006_Search_Customer by Company name *****************
+10272025 01:31:15 PM: INFO: ************* Login is Successful *****************
+10272025 01:31:15 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:31:16 PM: INFO: ************* Searching 'Customer' by Company name *****************
+10272025 01:32:45 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:32:45 PM: INFO: ************* Test_004_Search_Customer by Email ID *****************
+10272025 01:32:49 PM: INFO: ************* Login is Successful *****************
+10272025 01:32:49 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:32:50 PM: INFO: ************* Searching 'Customer' by Email ID *****************
+10272025 01:33:04 PM: INFO: ************* Test_004_Search_Customer by Email ID is Failed *****************
+10272025 01:33:07 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:33:07 PM: INFO: ************* Test_005_Search_Customer by Name *****************
+10272025 01:33:10 PM: INFO: ************* Login is Successful *****************
+10272025 01:33:10 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:33:11 PM: INFO: ************* Searching 'Customer' by Name *****************
+10272025 01:33:14 PM: INFO: ************* Test_005_Search_Customer by Name is Passed *****************
+10272025 01:33:17 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:33:17 PM: INFO: ************* Test_006_Search_Customer by Company name *****************
+10272025 01:33:20 PM: INFO: ************* Login is Successful *****************
+10272025 01:33:20 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:33:21 PM: INFO: ************* Searching 'Customer' by Company name *****************
+10272025 01:33:26 PM: INFO: ************* Test_006_Search_Customer by Company name is Passed *****************
+10272025 01:34:20 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:34:20 PM: INFO: ************* Test_004_Search_Customer by Email ID *****************
+10272025 01:34:23 PM: INFO: ************* Login is Successful *****************
+10272025 01:34:23 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:34:24 PM: INFO: ************* Searching 'Customer' by Email ID *****************
+10272025 01:34:28 PM: INFO: ************* Test_004_Search_Customer by Email ID is Passed *****************
+10272025 01:34:30 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:34:30 PM: INFO: ************* Test_005_Search_Customer by Name *****************
+10272025 01:34:37 PM: INFO: ************* Login is Successful *****************
+10272025 01:34:37 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:34:49 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 01:34:49 PM: INFO: ************* Test_006_Search_Customer by Company name *****************
+10272025 01:34:52 PM: INFO: ************* Login is Successful *****************
+10272025 01:34:52 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 01:34:53 PM: INFO: ************* Searching 'Customer' by Company name *****************
+10272025 01:34:57 PM: INFO: ************* Test_006_Search_Customer by Company name is Passed *****************
+10272025 04:18:18 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10272025 04:18:18 PM: INFO: ************* Verifying Add New Customer Page *****************
+10272025 04:18:21 PM: INFO: ************* Login is completed *****************
+10272025 04:18:21 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10272025 04:18:23 PM: INFO: ************* Providing 'New Customer' info started *****************
+10272025 04:18:38 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10272025 04:18:43 PM: INFO: Actual success message: ×
+The new customer has been added successfully.
+10272025 04:18:43 PM: INFO: ************* Test_003_Add_New_Customer testcase is Passed *****************
+10272025 04:18:47 PM: INFO: ************* TEST_001_Login *****************
+10272025 04:18:47 PM: INFO: ************* Verifying Home Page Title *****************
+10272025 04:18:48 PM: INFO: ************* Home Page Title test is passed *****************
+10272025 04:18:50 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 04:18:50 PM: INFO: ************* Test_004_Search_Customer by Email ID *****************
+10272025 04:18:52 PM: INFO: ************* Login is Successful *****************
+10272025 04:18:52 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 04:18:53 PM: INFO: ************* Searching 'Customer' by Email ID *****************
+10272025 04:18:57 PM: INFO: ************* Test_004_Search_Customer by Email ID is Passed *****************
+10272025 04:45:40 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10272025 04:45:40 PM: INFO: ************* Verifying Add New Customer Page *****************
+10272025 04:45:44 PM: INFO: ************* Login is completed *****************
+10272025 04:45:44 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10272025 04:45:46 PM: INFO: ************* Providing 'New Customer' info started *****************
+10272025 04:46:01 PM: INFO: ************* nopCommerce admin demo store is selected *****************
+10272025 04:46:06 PM: INFO: Actual success message: ×
+The new customer has been added successfully.
+10272025 04:46:06 PM: INFO: ************* Test_003_Add_New_Customer testcase is Passed *****************
+10272025 04:46:09 PM: INFO: ************* TEST_001_Login *****************
+10272025 04:46:09 PM: INFO: ************* Verifying Home Page Title *****************
+10272025 04:46:11 PM: INFO: ************* Home Page Title test is passed *****************
+10272025 04:46:12 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 04:46:12 PM: INFO: ************* Test_004_Search_Customer by Email ID *****************
+10272025 04:46:15 PM: INFO: ************* Login is Successful *****************
+10272025 04:46:15 PM: INFO: ************* Navigating to 'Customers' search page *****************
+10272025 04:46:16 PM: INFO: ************* Searching 'Customer' by Email ID *****************
+10272025 04:46:20 PM: INFO: ************* Test_004_Search_Customer by Email ID is Passed *****************
+10272025 04:56:47 PM: INFO: ************* Test_003_Add_New_Customer *****************
+10272025 04:56:47 PM: INFO: ************* Verifying Add New Customer Page *****************
+10272025 04:56:50 PM: INFO: ************* Login is completed *****************
+10272025 04:56:50 PM: INFO: ************* Starting 'Add Customer' Test *****************
+10272025 04:56:56 PM: INFO: ************* TEST_001_Login *****************
+10272025 04:56:56 PM: INFO: ************* Verifying Home Page Title *****************
+10272025 04:56:58 PM: INFO: ************* Home Page Title test is passed *****************
+10272025 04:57:03 PM: INFO: ************* Verifying Search Customer Page *****************
+10272025 04:57:03 PM: INFO: ************* Test_004_Search_Customer by Email ID *****************
+10272025 04:57:07 PM: INFO: ************* Login is Successful *****************
+10272025 04:57:07 PM: INFO: ************* Navigating to 'Customers' search page *****************
